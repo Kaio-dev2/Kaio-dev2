@@ -59,33 +59,6 @@ Busco minha **oportunidade na área de tecnologia**, onde eu possa aplicar e exp
 
 ---
 
-<h2 align="center">Linguagens e estatísticas</h2>
-
-<div align="center">
-  <a href="https://github.com/Kaio-dev2">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api?username=Kaio-dev2&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-      alt="Estatísticas do GitHub"
-    />
-  </a>
-
-  <img
-    height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kaio-dev2&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&hide=html,css,vue,typescript"
-    alt="Linguagens mais utilizadas"
-  />
-</div>
-
-
-# Sequência de commits
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kaio-dev2&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 # 🔗 Conecte-se comigo
 
 🔗 https://kaio-richard.vercel.app/
